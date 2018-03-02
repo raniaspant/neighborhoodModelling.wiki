@@ -1,21 +1,21 @@
 Sensor:
--object ID
--signal range
+* object ID
+* signal range
 
 IOT objects:
--Object ID
--signal range
--signal acceptance list (which objects it can accept the signal from)
--output signal list (which objects it will send signal to)
+* Object ID
+* signal range
+* signal acceptance list (which objects it can accept the signal from)
+* output signal list (which objects it will send signal to)
 
 Human:
--object ID
--Has phone state (if no phone, can only be communicated to by another person)
--tech signal radius
--human signal radius (person to person information spreading)
--tech signal acceptance list
--human signal acceptance list
--remote contact list (Humans that would be texted info even if outside of radius)
+* object ID
+* Has phone state (if no phone, can only be communicated to by another person)
+* tech signal radius
+* human signal radius (person to person information spreading)
+* tech signal acceptance list
+* human signal acceptance list
+* remote contact list (Humans that would be texted info even if outside of radius)
 
 --------------------------------------
 
